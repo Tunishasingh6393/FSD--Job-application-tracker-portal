@@ -1,0 +1,6 @@
+{
+  "name": "Job Application Tracker Portal",
+  "description": "Full-stack job application tracker with status pipelines, resume customization tracking, and deadline reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
